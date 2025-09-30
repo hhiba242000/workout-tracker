@@ -1,0 +1,58 @@
+from app.schemas.user import User, UserCreate, UserUpdate
+from app.schemas.token import Token, TokenData
+from app.schemas.exercise import Exercise, ExerciseCreate, ExerciseList
+from app.schemas.workout import (
+    WorkoutPlan,
+    WorkoutPlanCreate,
+    WorkoutPlanUpdate,
+    WorkoutPlanList,
+    WorkoutPlanExercise,
+    WorkoutPlanExerciseCreate,
+    WorkoutPlanExerciseUpdate,
+    ScheduledWorkout,
+    ScheduledWorkoutCreate,
+    ScheduledWorkoutUpdate,
+    ScheduledWorkoutList,
+)
+from app.schemas.workout_log import (
+    WorkoutLog,
+    WorkoutLogCreate,
+    WorkoutLogUpdate,
+    WorkoutLogList,
+    ExerciseLog,
+    ExerciseLogCreate,
+    ProgressSummary,
+    ExerciseProgress,
+    PersonalRecord,
+)
+
+__all__ = [
+    "User",
+    "UserCreate",
+    "UserUpdate",
+    "Token",
+    "TokenData",
+    "Exercise",
+    "ExerciseCreate",
+    "ExerciseList",
+    "WorkoutPlan",
+    "WorkoutPlanCreate",
+    "WorkoutPlanUpdate",
+    "WorkoutPlanList",
+    "WorkoutPlanExercise",
+    "WorkoutPlanExerciseCreate",
+    "WorkoutPlanExerciseUpdate",
+    "ScheduledWorkout",
+    "ScheduledWorkoutCreate",
+    "ScheduledWorkoutUpdate",
+    "ScheduledWorkoutList",
+    "WorkoutLog",
+    "WorkoutLogCreate",
+    "WorkoutLogUpdate",
+    "WorkoutLogList",
+    "ExerciseLog",
+    "ExerciseLogCreate",
+    "ProgressSummary",
+    "ExerciseProgress",
+    "PersonalRecord",
+]
