@@ -1,45 +1,74 @@
-# Workout Tracker API
+# 🏋️ Workout Tracker API
 
-A comprehensive backend system for tracking workouts, managing workout plans, and monitoring fitness progress.
+A comprehensive RESTful API for tracking workouts, managing workout plans, and monitoring fitness progress. Built with FastAPI, SQLAlchemy, and JWT authentication.
 
-## Features
+![Python Version](https://img.shields.io/badge/python-3.11%2B-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115.0-green)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
-- 🔐 JWT Authentication
-- 💪 Workout Plan Management
-- 📊 Progress Tracking & Reports
-- 📅 Workout Scheduling
-- 🏋️ Exercise Library
+## 🌟 Features
 
-## Tech Stack
+### Core Functionality
+- 🔐 **JWT Authentication** - Secure user registration and login
+- 💪 **Exercise Library** - Pre-seeded database with 21+ exercises
+- 📋 **Workout Plans** - Create and manage custom workout routines
+- 📅 **Workout Scheduling** - Schedule workouts for specific dates
+- 📊 **Progress Tracking** - Log completed workouts and track performance
+- 📈 **Analytics & Reports** - View progress, personal records, and streaks
 
-- **Framework**: FastAPI
-- **Database**: SQLite (development) / PostgreSQL (production)
-- **Authentication**: JWT
-- **ORM**: SQLAlchemy
-- **Validation**: Pydantic
+### Technical Features
+- RESTful API design
+- Automatic API documentation (OpenAPI/Swagger)
+- Database migrations with Alembic
+- Comprehensive input validation with Pydantic
+- Password hashing with bcrypt
+- Token-based authentication
+- Modular architecture with separation of concerns
 
-## Getting Started
+## 🚀 Quick Start
 
 ### Prerequisites
-
-- Python 3.8+
-- pip
+- Python 3.11 or higher
+- pip (Python package manager)
 
 ### Installation
 
-1. Clone the repository
-2. Create virtual environment:
+1. **Clone the repository**
 ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
+git clone https://github.com/yourusername/workout-tracker.git
+cd workout-tracker
 ```
-3.Install dependencies:
 
-bash   pip install -r requirements.txt
+2. **Create virtual environment**
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
+3. **Install dependencies**
 
-4. Create .env file with required environment variables
-5. Run the application:
+```bash
+pip install -r requirements.txt
+```
 
-bash   uvicorn app.main:app --reload
+4. **Set up environment variables**
+```bash
+cp .env.example .env
+```
 
-Visit http://localhost:8000/docs for API documentation
+5. **Run database migrations**
+
+```bash
+alembic upgrade head
+```
+
+6. **Seed the database**
+
+```bash
+python seed_db.py
+```
+
+7. **Start the server**
+
+```bash
+uvicorn app.main:app --reload
+```

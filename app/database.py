@@ -4,11 +4,9 @@ from sqlalchemy.orm import sessionmaker
 from app.config import settings
 
 # Create database engine
-# For SQLite, we use 'sqlite:///' prefix
-# For async SQLite, we'd use 'sqlite+aiosqlite:///'
 engine = create_engine(
     settings.database_url,
-    connect_args={"check_same_thread": False}  # Needed for SQLite
+    connect_args={"check_same_thread": False}
 )
 
 # Create SessionLocal class
